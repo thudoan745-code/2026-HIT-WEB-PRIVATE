@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    margin: 0 auto;
+    width: 100%;
+}
+
+header{
+    height: 50px;
+    background-color: yellow;
+    text-align: center;
+    padding-top: 15px;
+    border: 1px solid black;
+}
+
+.header-content{
+    height: 130px;
+    background-color: lightskyblue;
+    text-align: center;
+    padding-top: 30px;
+    color: white;
+    border: 1px solid black;
+}
+.header-content p{
+    padding-top: 5px;
+}
+.bold-text{
+    font-weight: bold;
+}
+.horizontal-menu {
+    min-height: 44px;
+    background-color: pink;
+}
+.horizontal-menu ul{
+    display: flex;
+    list-style: none;
+}
+.horizontal-menu li{
+    padding: 10px 15px;
+}
+.horizontal-menu a{
+    text-decoration: none;
+    color: black;
+}
+.body{
+    display: flex;
+}
+.body-left{
+    width: 600px;
+    background-color: gainsboro;
+}
+.body-left p{
+    padding-top: 10px;
+}
+.body-left h3{
+    padding-top: 10px;
+}
+.image-left-top{
+    padding: 50px 20px;
+    border: 1px solid black;
+    background-color: gray;
+}
+.image-left{
+    padding: 15px 20px;
+    border: 1px solid black;
+    background-color: gray;
+    margin-top: 10px;
+}
+.body-right{
+    margin-left: 20px;
+}
+.image-right{
+    padding: 80px 50px;
+    border: 1px solid black;
+    background-color: gray;
+}
+.body-right p{
+    padding-top: 10px;
+}
+.body-right h5{
+    font-weight: bold;
+}
+footer{
+    background-color: gainsboro;
+    height: 90px;
+    border: 1px solid black;
+    text-align: center;
+    padding-top: 30px;
+}
+
